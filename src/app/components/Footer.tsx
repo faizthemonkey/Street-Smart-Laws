@@ -5,7 +5,7 @@ export function Footer() {
 
   return (
     <motion.footer
-      className="bg-[#0f0a0a] border-t border-red-900/20 py-12"
+      className="theme-section-alt border-t border-red-900/20 py-12"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}

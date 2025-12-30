@@ -33,7 +33,7 @@ export function ReviewsSection() {
   return (
     <motion.section
       id="reviews"
-      className="py-24 bg-[#0f0a0a]"
+      className="py-24 theme-section-alt"
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
@@ -59,7 +59,7 @@ export function ReviewsSection() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.4, delay: index * 0.08 }}
             >
-              <Card className="bg-gradient-to-br from-[#2d1414] to-[#1a0f0f] border-red-900/30 hover:border-red-600/50 transition-all duration-300">
+              <Card className="theme-section-alt border-red-900/30 hover:border-red-600/50 transition-all duration-300">
                 <CardContent className="p-6">
                   <div className="flex items-center gap-1 mb-4">
                     {[...Array(review.rating)].map((_, i) => (

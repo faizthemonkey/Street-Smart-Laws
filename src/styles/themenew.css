@@ -38,6 +38,11 @@
   --clr-warning: var(--clr-golden-a30);
   --clr-danger: oklch(60% 0.18 25);
 
+  /* Buttons (Red Theme) */
+  --clr-button: oklch(55% 0.22 27);
+  --clr-button-hover: oklch(50% 0.22 27);
+  --clr-button-text: oklch(98% 0.02 95);
+
   /* Effects */
   --radius-sm: 6px;
   --radius-md: 12px;
@@ -167,6 +172,18 @@ button:active {
   transform: translateY(0);
 }
 
+button[data-slot="button"],
+[data-slot="button"] {
+  background: var(--clr-button);
+  color: var(--clr-button-text);
+  box-shadow: var(--shadow-sm);
+}
+
+button[data-slot="button"]:hover,
+[data-slot="button"]:hover {
+  background: var(--clr-button-hover);
+}
+
 /* ================================
    INPUTS
    ================================ */
@@ -237,4 +254,16 @@ select:focus {
 
 ::-webkit-scrollbar-track {
   background: transparent;
+}
+
+.theme-page-root {
+  background: var(--clr-bg);
+}
+
+.theme-section {
+  background: var(--clr-bg);
+}
+
+.theme-section-alt {
+  background: var(--clr-surface);
 }

@@ -15,7 +15,7 @@ export function PurchaseSection() {
   return (
     <motion.section
       id="purchase"
-      className="py-24 bg-gradient-to-b from-[#0f0a0a] via-[#2d1414] to-[#1a0f0f] relative overflow-hidden"
+      className="py-24 theme-section relative overflow-hidden"
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
@@ -39,7 +39,7 @@ export function PurchaseSection() {
             </p>
           </div>
 
-          <div className="bg-gradient-to-br from-[#2d1414] to-[#1a0f0f] border border-red-900/30 rounded-2xl p-8 md:p-12">
+          <div className="theme-section-alt border border-red-900/30 rounded-2xl p-8 md:p-12">
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               {/* Left - Book Cover */}
               <motion.div

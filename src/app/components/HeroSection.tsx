@@ -12,7 +12,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden bg-gradient-to-b from-[#1a0f0f] via-[#2d1414] to-[#1a0f0f]">
+    <section className="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden theme-section">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
@@ -62,7 +62,7 @@ export function HeroSection() {
               <Button
                 onClick={scrollToPurchase}
                 size="lg"
-                className="bg-red-600 hover:bg-red-700 text-white group"
+                className="group"
               >
                 Purchase Copy - $29.99
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />

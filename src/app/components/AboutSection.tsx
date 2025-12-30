@@ -29,7 +29,7 @@ export function AboutSection() {
   return (
     <motion.section
       id="about"
-      className="py-24 bg-[#0f0a0a]"
+      className="py-24 theme-section-alt"
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
@@ -75,7 +75,7 @@ export function AboutSection() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.4, delay: index * 0.08 }}
             >
-              <Card className="bg-gradient-to-br from-[#2d1414] to-[#1a0f0f] border-red-900/30 hover:border-red-600/50 transition-all duration-300 group">
+              <Card className="theme-section-alt border-red-900/30 hover:border-red-600/50 transition-all duration-300 group">
                 <CardContent className="p-6">
                   <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-600/30 transition-colors">
                     <feature.icon className="w-6 h-6 text-red-600" />
