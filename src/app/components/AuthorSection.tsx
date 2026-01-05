@@ -34,7 +34,7 @@ export function AuthorSection() {
               <p className="text-xl text-red-500 mb-2">Siddhant Pandey</p>
             </div>
 
-            <div className="space-y-4 text-gray-300">
+            <div className="space-y-4 text-stone-100">
               <p>
                 Siddhant Pandey is a legal strategist and author dedicated to demystifying India's complex 
                 legal system for everyday citizens. With years of experience studying criminal law and real-world 
@@ -55,7 +55,7 @@ export function AuthorSection() {
 
             <div className="pt-6">
               <div className="bg-red-900/20 border border-red-900/30 rounded-lg p-6">
-                <p className="text-gray-300 italic">
+                <p className="text-stone-100 italic">
                   "In the game of law, knowledge isn't just power—it's survival. This book is your strategy guide."
                 </p>
                 <p className="text-red-500 mt-2">— Siddhant Pandey</p>

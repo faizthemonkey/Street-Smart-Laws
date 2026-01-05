@@ -31,7 +31,7 @@ export function HeroSection() {
             transition={{ duration: 0.6 }}
           >
             {/* Badges */}
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap ml-8 gap-3">
               <Badge variant="outline" className="border-yellow-600 text-yellow-600 bg-yellow-600/10">
                 <span className="mr-1">🏆</span> #1 Best Seller in Law
               </Badge>
@@ -42,23 +42,23 @@ export function HeroSection() {
 
             {/* Main Heading */}
             <div>
-              <h1 className="mb-4">
-                <span className="block text-white">Defend Your</span>
-                <span className="block text-red-600">Rights.</span>
+              <h1 className="mb-4 ml-8">
+                <span className="block text-slate-950">Defend Your</span>
+                <span className="block text-red-700">Rights.</span>
               </h1>
-              <p className="text-xl text-gray-300 italic">
+              <p className="text-xl ml-8 text-slate-800 italic">
                 Navigate the penal code with absolute authority.
               </p>
             </div>
 
             {/* Description */}
-            <p className="text-gray-400 max-w-xl">
+            <p className="text-slate-800 ml-8 max-w-xl">
               "Street Smart Laws – Criminal Edition" is the definitive manual for understanding criminal law on the ground level. 
               Written by Siddhant Pandey, this guide strips away the jargon and hands you the power of knowledge.
             </p>
 
             {/* CTA Buttons */}
-            <div className="flex flex-wrap gap-4">
+            <div className="flex flex-wrap gap-4 ml-8">
               <Button
                 onClick={scrollToPurchase}
                 size="lg"
@@ -78,15 +78,15 @@ export function HeroSection() {
             </div>
 
             {/* Rating */}
-            <div className="flex items-center gap-4 pt-4">
+            <div className="flex items-center gap-4 pt-4 ml-8">
               <div className="flex items-center gap-1">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 fill-yellow-500 text-yellow-500" />
+                  <Star key={i} className="w-5 h-5 fill-gray-700 text-yellow-500" />
                 ))}
               </div>
-              <div className="text-white">
+              <div className="text-slate-900">
                 <span className="mr-1">4.9/5</span>
-                <span className="text-gray-400">from 1,240 reviews</span>
+                <span className="text-slate-700">from 1,240 reviews</span>
               </div>
             </div>
           </motion.div>
@@ -106,7 +106,7 @@ export function HeroSection() {
               {/* Book Cover */}
               <div className="relative z-10 transform hover:scale-105 transition-transform duration-500">
                 <img
-                  src="/book-cover.png"
+                  src="/mockup-1.png"
                   alt="Street Smart Laws - Criminal Edition Book Cover"
                   className="w-full max-w-md mx-auto drop-shadow-2xl"
                 />

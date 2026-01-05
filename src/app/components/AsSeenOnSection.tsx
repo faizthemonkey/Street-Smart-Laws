@@ -1,11 +1,14 @@
 import { motion } from 'motion/react';
+import amazonLogo from '../../svgicons/amazon-icon-logo-svgrepo-com.svg';
+import googlePlayLogo from '../../svgicons/google-play-svgrepo-com.svg';
+import appleLogo from '../../svgicons/apple-svgrepo-com.svg';
 
 export function AsSeenOnSection() {
   const platforms = [
-    { name: 'Amazon', label: 'Amazon', short: 'Amazon' },
-    { name: 'Kindle', label: 'Kindle Edition', short: 'Kindle' },
-    { name: 'Google Play Books', label: 'Google Play Books', short: 'Google Play Books' },
-    { name: 'Apple Books', label: 'Apple Books', short: 'Apple Books' },
+    { name: 'Amazon', label: 'Amazon', icon: amazonLogo },
+    { name: 'Kindle', label: 'Kindle Edition', icon: amazonLogo },
+    { name: 'Google Play Books', label: 'Google Play Books', icon: googlePlayLogo },
+    { name: 'Apple Books', label: 'Apple Books', icon: appleLogo },
   ];
 
   return (
@@ -18,18 +21,18 @@ export function AsSeenOnSection() {
       transition={{ duration: 0.5 }}
     >
       <div className="container mx-auto px-4">
-        <div className="flex flex-col items-center gap-6">
+        <div className="flex flex-col items-center gap-10">
           <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">As seen on</p>
-          <div className="flex flex-wrap justify-center gap-6 md:gap-10">
+          <div className="flex flex-wrap justify-center gap-10 md:gap-40">
             {platforms.map((platform) => (
               <div
                 key={platform.name}
-                className="inline-flex items-center gap-2 rounded-full bg-card/60 px-4 py-2 border border-border text-xs md:text-sm text-foreground/80"
+                className="flex flex-col items-center gap-3 rounded-2xl bg-card/70 px-6 py-4 border border-border text-xs md:text-sm text-foreground/80 shadow-sm"
               >
-                <span className="h-6 w-6 rounded-full bg-destructive/20 flex items-center justify-center text-[0.65rem] font-semibold text-destructive">
-                  {platform.short[0]}
+                <span className="h-12 w-12 rounded-full bg-white flex items-center justify-center shadow-md">
+                  <img src={platform.icon} alt={platform.label} className="h-7 w-7" />
                 </span>
-                <span>{platform.label}</span>
+                <span className="text-xs md:text-sm text-foreground/80 text-center">{platform.label}</span>
               </div>
             ))}
           </div>

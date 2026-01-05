@@ -121,12 +121,10 @@ body::before {
    ================================ */
 
 h1, h2, h3, h4 {
-  color: var(--clr-text-primary);
   letter-spacing: -0.02em;
 }
 
 p {
-  color: var(--clr-text-secondary);
   line-height: 1.6;
 }
 

@@ -42,20 +42,20 @@ export function AboutSection() {
             <span className="text-red-600">legal nightmare</span>
             <span className="text-white">,</span>
           </h2>
-          <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+          <p className="text-xl text-stone-50 max-w-3xl mx-auto">
             this is the book that keeps you standing.
           </p>
         </div>
 
         <div className="max-w-4xl mx-auto mb-16">
           <div className="bg-gradient-to-r from-red-900/20 to-transparent border border-red-900/30 rounded-lg p-8">
-            <p className="text-gray-300 mb-6">
+            <p className="text-stone-50 mb-6">
               <span className="text-red-500 italic">Street Smart Laws: Criminal Edition</span> turns India's most 
               intimidating criminal laws into sharp, street-ready survival tactics. Packed with real cases, 
               fast-paced storytelling, and brutally clear guidance, it shows exactly how people get trapped, 
               and how to stay three steps ahead!
             </p>
-            <p className="text-gray-300">
+            <p className="text-stone-100">
               No jargon. No lectures. Just the truth about what really happens when the system comes knocking, 
               and how to walk out safe, sane, and smarter.
             </p>
@@ -80,8 +80,8 @@ export function AboutSection() {
                   <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-600/30 transition-colors">
                     <feature.icon className="w-6 h-6 text-red-600" />
                   </div>
-                  <h4 className="text-white mb-2">{feature.title}</h4>
-                  <p className="text-gray-400 text-sm">{feature.description}</p>
+                  <h4 className="text-stone-50 mb-2">{feature.title}</h4>
+                  <p className="text-stone-100 text-sm">{feature.description}</p>
                 </CardContent>
               </Card>
             </motion.div>

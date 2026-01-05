@@ -12,7 +12,7 @@ export function Footer() {
       transition={{ duration: 0.5 }}
     >
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-3 gap-8 mb-8">
+        <div className="grid md:grid-cols-5 gap-10 mb-10">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
@@ -29,27 +29,46 @@ export function Footer() {
             </p>
           </div>
 
-          {/* Quick Links */}
+          {/* Quick Links 1 */}
           <div>
             <h4 className="text-white mb-4">Quick Links</h4>
-            <ul className="space-y-2 text-gray-400 text-sm">
+            <ul className="space-y-2 text-gray-400 text-xs">
               <li>
-                <button onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors">
+                <button
+                  onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
+                >
                   About the Book
                 </button>
               </li>
               <li>
-                <button onClick={() => document.getElementById('author')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors">
+                <button
+                  onClick={() => document.getElementById('author')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
+                >
                   About the Author
                 </button>
               </li>
+            </ul>
+          </div>
+
+          {/* Quick Links 2 */}
+          <div>
+            <h4 className="text-white mb-4">Explore</h4>
+            <ul className="space-y-2 text-gray-400 text-xs">
               <li>
-                <button onClick={() => document.getElementById('reviews')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors">
+                <button
+                  onClick={() => document.getElementById('reviews')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
+                >
                   Reviews
                 </button>
               </li>
               <li>
-                <button onClick={() => document.getElementById('purchase')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-white transition-colors">
+                <button
+                  onClick={() => document.getElementById('purchase')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
+                >
                   Purchase
                 </button>
               </li>
@@ -59,24 +78,31 @@ export function Footer() {
           {/* Legal */}
           <div>
             <h4 className="text-white mb-4">Legal</h4>
-            <ul className="space-y-2 text-gray-400 text-sm">
+            <ul className="space-y-2 text-gray-400 text-xs">
               <li>
-                <a href="#" className="hover:text-white transition-colors">
+                <a href="#" className="hover:text-white transition-colors px-1 py-0.5 inline-flex rounded-full">
                   Privacy Policy
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors">
+                <a href="#" className="hover:text-white transition-colors px-1 py-0.5 inline-flex rounded-full">
                   Terms of Service
                 </a>
               </li>
+            </ul>
+          </div>
+
+          {/* Support */}
+          <div>
+            <h4 className="text-white mb-4">Support</h4>
+            <ul className="space-y-2 text-gray-400 text-xs">
               <li>
-                <a href="#" className="hover:text-white transition-colors">
+                <a href="#" className="hover:text-white transition-colors px-1 py-0.5 inline-flex rounded-full">
                   Refund Policy
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors">
+                <a href="#" className="hover:text-white transition-colors px-1 py-0.5 inline-flex rounded-full">
                   Contact Us
                 </a>
               </li>

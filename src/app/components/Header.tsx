@@ -19,13 +19,7 @@ export function Header() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 bg-red-600 flex items-center justify-center">
-             <img
-             src="/book-cover.png"
-             alt="Street Smart Laws Book Cover"
-             className="w-full max-w-sm mx-auto drop-shadow-2xl transform hover:scale-105 transition-transform duration-500"
-             />
-            </div>
+            
             <div>
               <div className="uppercase tracking-wider">Street Smart Laws</div>
               <div className="text-xs text-red-600 uppercase tracking-wider">Criminal Edition</div>
@@ -34,27 +28,34 @@ export function Header() {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">
-            <button
+            <Button
+              variant="ghost"
+              size="sm"
               onClick={() => scrollToSection('about')}
-              className="text-gray-300 hover:text-white transition-colors"
+              className="px-4 text-sm font-medium text-gray-200 hover:text-white"
             >
               About the Book
-            </button>
-            <button
+            </Button>
+            <Button
+              variant="ghost"
+              size="sm"
               onClick={() => scrollToSection('author')}
-              className="text-gray-300 hover:text-white transition-colors"
+              className="px-4 text-sm font-medium text-gray-200 hover:text-white"
             >
               About the Author
-            </button>
-            <button
+            </Button>
+            <Button
+              variant="ghost"
+              size="sm"
               onClick={() => scrollToSection('reviews')}
-              className="text-gray-300 hover:text-white transition-colors"
+              className="px-4 text-sm font-medium text-gray-200 hover:text-white"
             >
               Reviews
-            </button>
+            </Button>
             <Button
               onClick={() => scrollToSection('purchase')}
-              className="bg-red-600 hover:bg-red-700 text-white"
+              size="sm"
+              className="ml-2 px-4 text-sm font-semibold bg-red-600 hover:bg-red-700 text-white"
             >
               Get Your Copy
             </Button>
