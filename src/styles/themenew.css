@@ -10,6 +10,12 @@
   --clr-golden-a30: oklch(67.5% 0.13 73.7);
   --clr-golden-a40: oklch(78% 0.151 74);
 
+  /* Custom Hero Gradient (OKLab, dark base with light highlight) */
+  --clr-custom-a0: oklab(16% 0.015 0.009);
+  --clr-custom-a10: oklab(22% 0.081 0.036);
+  --clr-custom-a20: oklab(30% 0.142 0.068);
+  --clr-custom-a30: oklab(88% 0.02 0.0);
+
   /* Gradient Background (LIGHT) */
   --clr-bg: linear-gradient(
     135deg,
@@ -264,4 +270,54 @@ select:focus {
 
 .theme-section-alt {
   background: var(--clr-surface);
+}
+
+/* Animated hero gradient using custom OKLab colors */
+.hero-gradient-animated {
+  position: relative;
+  background-image: linear-gradient(
+    135deg,
+    var(--clr-custom-a0) 0%,
+    var(--clr-custom-a10) 25%,
+    var(--clr-custom-a20) 60%,
+    var(--clr-custom-a30) 100%
+  );
+  background-size: 200% 200%;
+  animation: heroGradientShift 3s ease-in-out infinite alternate;
+}
+
+@keyframes heroGradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  10% {
+    background-position: 15% 60%;
+  }
+  20% {
+    background-position: 30% 70%;
+  }
+  30% {
+    background-position: 40% 85%;
+  }
+  40% {
+    background-position: 50% 95%;
+  }
+  50% {
+    background-position: 60% 100%;
+  }
+  60% {
+    background-position: 70% 95%;
+  }
+  70% {
+    background-position: 80% 85%;
+  }
+  80% {
+    background-position: 90% 70%;
+  }
+  90% {
+    background-position: 95% 60%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
 }

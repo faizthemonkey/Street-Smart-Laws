@@ -7,7 +7,7 @@ export function AuthorSection() {
       className="py-24 bg-background"
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
+      viewport={{ amount: 0.3 }}
       transition={{ duration: 0.6 }}
     >
       <div className="container mx-auto px-4">
@@ -17,7 +17,7 @@ export function AuthorSection() {
             <div className="relative">
               <div className="absolute inset-0 bg-white/5 blur-3xl rounded-full"></div>
               <img
-                src="/author-illustration.png"
+                src="/sidd-jobs.png"
                 alt="Strategic thinking illustration"
                 className="relative z-10 w-full max-w-lg mx-auto drop-shadow-2xl"
               />

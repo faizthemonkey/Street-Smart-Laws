@@ -36,7 +36,7 @@ export function ReviewsSection() {
       className="py-24 bg-background"
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
+      viewport={{ amount: 0.3 }}
       transition={{ duration: 0.6 }}
     >
       <div className="container mx-auto px-4">
@@ -56,7 +56,7 @@ export function ReviewsSection() {
               key={index}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={{ amount: 0.3 }}
               transition={{ duration: 0.4, delay: index * 0.08 }}
             >
               <Card className="border-red-900/30 hover:border-red-600/50 transition-all duration-300">

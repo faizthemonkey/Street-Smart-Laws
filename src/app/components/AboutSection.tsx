@@ -32,7 +32,7 @@ export function AboutSection() {
       className="py-24 bg-background"
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
+      viewport={{ amount: 0.3 }}
       transition={{ duration: 0.6 }}
     >
       <div className="container mx-auto px-4">
@@ -72,7 +72,7 @@ export function AboutSection() {
               key={index}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={{ amount: 0.3 }}
               transition={{ duration: 0.4, delay: index * 0.08 }}
             >
               <Card className="border-red-900/30 hover:border-red-600/50 transition-all duration-300 group">
@@ -86,6 +86,18 @@ export function AboutSection() {
               </Card>
             </motion.div>
           ))}
+        </div>
+
+        {/* Author Illustration below About section */}
+        <div className="mt-20 flex justify-center">
+          <div className="relative max-w-3xl w-full px-4">
+            <div className="absolute inset-0 bg-white/5 blur-3xl rounded-full" aria-hidden="true"></div>
+            <img
+              src="/author-illustration.png"
+              alt="Illustration representing Street Smart Laws"
+              className="relative z-10 w-full max-w-2xl mx-auto drop-shadow-2xl rounded-2xl transform transition-transform duration-500 hover:scale-105"
+            />
+          </div>
         </div>
       </div>
     </motion.section>

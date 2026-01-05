@@ -18,7 +18,7 @@ export function PurchaseSection() {
       className="py-24 bg-background relative overflow-hidden"
       initial={{ opacity: 0, y: 60 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
+      viewport={{ amount: 0.3 }}
       transition={{ duration: 0.6 }}
     >
       {/* Background Effects */}
@@ -40,19 +40,19 @@ export function PurchaseSection() {
           </div>
 
           <div className="bg-card border border-red-900/30 rounded-2xl p-8 md:p-12">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="grid lg:grid-cols-2 gap-10 items-center">
               {/* Left - Book Cover */}
               <motion.div
                 className="order-2 lg:order-1"
                 initial={{ opacity: 0, x: -40 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, amount: 0.4 }}
+                viewport={{ amount: 0.4 }}
                 transition={{ duration: 0.5 }}
               >
                 <img
-                  src="/book-cover.png"
+                  src="/mockup-1.png"
                   alt="Street Smart Laws Book Cover"
-                  className="w-full max-w-sm mx-auto drop-shadow-2xl transform hover:scale-105 transition-transform duration-500"
+                  className="w-full max-w-sm mx-auto drop-shadow-2xl transform hover:scale-200 transition-transform duration-500"
                 />
               </motion.div>
 
@@ -61,7 +61,7 @@ export function PurchaseSection() {
                 className="order-1 lg:order-2 space-y-8"
                 initial={{ opacity: 0, x: 40 }}
                 whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, amount: 0.4 }}
+                viewport={{ amount: 0.4 }}
                 transition={{ duration: 0.5, delay: 0.1 }}
               >
                 <div>

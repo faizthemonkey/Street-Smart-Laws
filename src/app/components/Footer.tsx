@@ -8,7 +8,7 @@ export function Footer() {
       className="bg-background border-t border-red-900/20 py-12"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
+      viewport={{ amount: 0.2 }}
       transition={{ duration: 0.5 }}
     >
       <div className="container mx-auto px-4">
@@ -29,51 +29,10 @@ export function Footer() {
             </p>
           </div>
 
-          {/* Quick Links 1 */}
-          <div>
-            <h4 className="text-white mb-4">Quick Links</h4>
-            <ul className="space-y-2 text-gray-400 text-xs">
-              <li>
-                <button
-                  onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
-                >
-                  About the Book
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => document.getElementById('author')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
-                >
-                  About the Author
-                </button>
-              </li>
-            </ul>
-          </div>
+          {/* Empty middle columns for spacing */}
+          <div aria-hidden="true" />
 
-          {/* Quick Links 2 */}
-          <div>
-            <h4 className="text-white mb-4">Explore</h4>
-            <ul className="space-y-2 text-gray-400 text-xs">
-              <li>
-                <button
-                  onClick={() => document.getElementById('reviews')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
-                >
-                  Reviews
-                </button>
-              </li>
-              <li>
-                <button
-                  onClick={() => document.getElementById('purchase')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="hover:text-white transition-colors px-1 py-0.5 rounded-full"
-                >
-                  Purchase
-                </button>
-              </li>
-            </ul>
-          </div>
+          <div aria-hidden="true" />
 
           {/* Legal */}
           <div>
@@ -95,6 +54,10 @@ export function Footer() {
           {/* Support */}
           <div>
             <h4 className="text-white mb-4">Support</h4>
+            <div className="text-gray-400 text-xs space-y-1 mb-3">
+              <p>Email: contact@streetsmartlaws.com</p>
+              <p>Phone: +91-XXXXXXXXXX</p>
+            </div>
             <ul className="space-y-2 text-gray-400 text-xs">
               <li>
                 <a href="#" className="hover:text-white transition-colors px-1 py-0.5 inline-flex rounded-full">

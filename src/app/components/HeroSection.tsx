@@ -12,7 +12,7 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden theme-section">
+    <section className="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden theme-section hero-gradient-animated">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
@@ -27,7 +27,7 @@ export function HeroSection() {
             className="space-y-8"
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.6 }}
+            viewport={{ amount: 0.6 }}
             transition={{ duration: 0.6 }}
           >
             {/* Badges */}
@@ -43,16 +43,16 @@ export function HeroSection() {
             {/* Main Heading */}
             <div>
               <h1 className="mb-4 ml-8">
-                <span className="block text-slate-950">Defend Your</span>
-                <span className="block text-red-700">Rights.</span>
+                <span className="block text-white">Defend Your</span>
+                <span className="block text-red-400">Rights.</span>
               </h1>
-              <p className="text-xl ml-8 text-slate-800 italic">
+              <p className="text-xl ml-8 text-gray-100 italic">
                 Navigate the penal code with absolute authority.
               </p>
             </div>
 
             {/* Description */}
-            <p className="text-slate-800 ml-8 max-w-xl">
+            <p className="text-gray-200 ml-8 max-w-xl">
               "Street Smart Laws – Criminal Edition" is the definitive manual for understanding criminal law on the ground level. 
               Written by Siddhant Pandey, this guide strips away the jargon and hands you the power of knowledge.
             </p>
@@ -81,12 +81,12 @@ export function HeroSection() {
             <div className="flex items-center gap-4 pt-4 ml-8">
               <div className="flex items-center gap-1">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 fill-gray-700 text-yellow-500" />
+                  <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
                 ))}
               </div>
-              <div className="text-slate-900">
+              <div className="text-gray-100">
                 <span className="mr-1">4.9/5</span>
-                <span className="text-slate-700">from 1,240 reviews</span>
+                <span className="text-gray-300">from 1,240 reviews</span>
               </div>
             </div>
           </motion.div>
@@ -96,7 +96,7 @@ export function HeroSection() {
             className="relative"
             initial={{ opacity: 0, x: 40 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.6 }}
+            viewport={{ amount: 0.6 }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <div className="relative perspective-1000">
@@ -108,7 +108,7 @@ export function HeroSection() {
                 <img
                   src="/mockup-1.png"
                   alt="Street Smart Laws - Criminal Edition Book Cover"
-                  className="w-full max-w-md mx-auto drop-shadow-2xl"
+                  className="w-full max-w-lg lg:max-w-xl mx-auto drop-shadow-2xl"
                 />
               </div>
 
