@@ -5,7 +5,7 @@ export function Footer() {
 
   return (
     <motion.footer
-      className="theme-section-alt border-t border-red-900/20 py-12"
+      className="bg-background border-t border-red-900/20 py-12"
       initial={{ opacity: 0, y: 40 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
@@ -85,7 +85,7 @@ export function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-red-900/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="border-t border-red-900/20 pt-8 flex flex-row flex-wrap justify-between items-center gap-4">
           <p className="text-gray-400 text-sm">
             © {currentYear} Siddhant Pandey. All rights reserved.
           </p>
